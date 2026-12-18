@@ -1,0 +1,1 @@
+Place your chosen MP3 in this folder and name it exactly wedding-song.mp3. It will play in the background after the guest taps Open Your Invitation.\n
